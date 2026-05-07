@@ -1,0 +1,42 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Music App</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="main-container">
+      <div class="top-bar">
+        <h1>Cloud Music Subscription App</h1>
+        <button onclick="logoutUser()">Logout</button>
+      </div>
+
+      <div class="user-area">
+        <h2>User Area</h2>
+        <p>Welcome, <span id="userName"></span></p>
+      </div>
+
+      <div class="subscription-area">
+        <h2>Subscription Area</h2>
+        <div id="subscriptionsContainer" class="songs-grid"></div>
+      </div>
+
+      <div class="query-area">
+        <h2>Query Area</h2>
+
+        <input type="text" id="titleInput" placeholder="Title" />
+        <input type="text" id="yearInput" placeholder="Year" />
+        <input type="text" id="artistInput" placeholder="Artist" />
+        <input type="text" id="albumInput" placeholder="Album" />
+
+        <button onclick="querySongs()">Query</button>
+
+        <p id="queryMessage"></p>
+      </div>
+
+      <div id="songsContainer" class="songs-grid"></div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
